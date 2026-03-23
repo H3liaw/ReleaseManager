@@ -49,6 +49,7 @@ GET /services?systemVersion=3  → [{ A: 2 }, { B: 1 }]
 ## Running
 
 ```bash
+cp .env.example .env   # then fill in your values
 docker compose up --build
 ```
 
