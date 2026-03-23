@@ -1,0 +1,31 @@
+.DS_Store
+
+# Maven/Java build outputs
+target/
+build/
+out/
+*.class
+*.jar
+*.war
+*.ear
+
+# Logs
+*.log
+logs/
+
+# IDE/editor files
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+
+# OS-generated files
+Thumbs.db
+
+# Environment/local config
+.env
+.env.*
+!.env.example
+
